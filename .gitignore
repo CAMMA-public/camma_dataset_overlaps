@@ -1,0 +1,12 @@
+labels/
+videos/
+resources/overlap_analysis.ipynb
+resources/rme_bkp.MD
+resources/README.MD
+MML-SurgAdapt/
+.ipynb_checkpoints
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
