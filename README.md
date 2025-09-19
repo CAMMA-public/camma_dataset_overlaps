@@ -110,8 +110,16 @@ We have observed that the surgical data science community often relies on the [*
 
 It is important to emphasize that the **Cholec80 dataset** was released to **extend and replace** the Strasbourg videos of the M2CAI dataset. Therefore:
 
-- When using **Cholec80**, only the **M2CAI-Munich** subset should be included. For example as done in the [FedCy paper.](https://arxiv.org/pdf/2203.07345)
-- The **M2CAI-Strasbourg** subset is best excluded, as it may overlap with the Cholec80 test set.
+- When using **Cholec80**, only the **M2CAI-Munich** subset should be included. For example, as done in the [FedCy paper.](https://arxiv.org/pdf/2203.07345)
+- The M2CAI-tool dataset has an overlap with the Cholec80 test set. The overlapping video IDs are shown below.
+
+| Cholec-80         | M2CAI-tool          | Overlap Count | Video IDs in Cholec-80| Video IDs in M2CAI-Tool|
+|-------------------|--------------------|----------------|------------------------|-----------------------|
+| Cholec80-test     | M2CAI-tool-train   | 10             | [67,68,69,70,71,72,73,74,75,76] | [1,2,3,4,5,6,7,8,9,10] |
+| Cholec80-test     | M2CAI-tool-test    | 5              | [61,62,64,65,66] | [11,12,13,14,15] |
+
+- **Therefore, we recommend that the *M2CAI-Strasbourg* subset is best excluded (for both phase and tool), as it has overlap with the Cholec80 test set.**
+
 
 
 
