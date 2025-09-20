@@ -4,7 +4,7 @@
 </a>
 </div>
 
-The *surgical data science* community is rapidly growing, with researchers increasingly combining different surgical datasets to develop more powerful models. This repository aims to provide a comprehensive analysis of video overlaps across different splits of the Cholec80, CholecT50, and Endoscapes datasets. The goal is to support the community in making informed decisions when selecting dataset splits, thereby helping to prevent evaluation bias and contamination.
+The *surgical data science* community is rapidly growing, with researchers increasingly combining different surgical datasets to develop more powerful models. This repository aims to provide an analysis of video overlaps across different splits of the Cholec80, CholecT50, and Endoscapes datasets. The goal is to support the community in making informed decisions when selecting dataset splits, thereby helping to prevent evaluation bias and contamination.
 
 This repository provides:
 
