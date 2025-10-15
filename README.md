@@ -123,7 +123,7 @@ It is important to emphasize that the **Cholec80 dataset** was released to **ext
 
 
 
-## Citation
+## References
 ```bibtex
 @article{twinanda2016endonet,
   title={Endonet: a deep architecture for recognition tasks on laparoscopic videos},
