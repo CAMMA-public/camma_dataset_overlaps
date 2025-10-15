@@ -21,7 +21,7 @@ python overlap_analysis.py
 The following table summarizes the video overlaps among the **Cholec80**, **CholecT50**, and **Endoscapes** datasets:
 
 ## Summary
-| Dataset A          | Dataset B          | Overlap Count | Video IDs in Dataset B                          | Video IDs in Dataset A (if applicable)       |
+| Dataset A          | Dataset B          | Overlap Count | Video IDs in Dataset B                          | Video IDs in Dataset A       |
 |--------------------|--------------------|---------------|------------------------------------------------|----------------------------------------------|
 | Cholec80-train     | CholecT50-train    | 16            | [1, 2, 4, 5, 13, 15, 18, 22, 23, 25, 26, 27, 31, 35, 36, 40] | - |
 | Cholec80-train     | CholecT50-val      | 3             | [8, 12, 29]                                    | - |
