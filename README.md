@@ -34,17 +34,17 @@ The following table summarizes the video overlaps among the **Cholec80**, **Chol
 | Cholec80-test      | CholecT50-test     | 4             | [51, 73, 74, 80]                               | - |
 | Endoscapes-train   | Cholec80-train     | 0             | -                                              | - |
 | Endoscapes-train   | Cholec80-val       | 0             | -                                              | - |
-| Endoscapes-train   | Cholec80-test      | 5             | [67, 68, 70, 71, 72]                           | [9606, 9624, 9674, 9680, 9762] |
+| Endoscapes-train   | Cholec80-test      | 5             | [67, 68, 70, 71, 72]                           | [1, 2, 3, 4, 7] |
 | Endoscapes-val     | Cholec80-train     | 0             | -                                              | - |
 | Endoscapes-val     | Cholec80-val       | 0             | -                                              | - |
-| Endoscapes-val     | Cholec80-test      | 1             | [66]                                           | [9559] |
+| Endoscapes-val     | Cholec80-test      | 1             | [66]                                           | [121] |
 | Endoscapes-test    | Cholec80-train     | 0             | -                                              | - |
 | Endoscapes-test    | Cholec80-val       | 0             | -                                              | - |
 | Endoscapes-test    | Cholec80-test      | 0             | -                                              | - |
-| Endoscapes-train   | CholecT50-train    | 4             | [68, 70, 96, 110]                              | [9624, 9674, 10981, 11488] |
+| Endoscapes-train   | CholecT50-train    | 4             | [68, 70, 96, 110]                              | [2, 3, 10, 33] |
 | Endoscapes-train   | CholecT50-val      | 0             | -                                              | - |
 | Endoscapes-train   | CholecT50-test     | 0             | -                                              | - |
-| Endoscapes-val     | CholecT50-train    | 2             | [66, 103]                                      | [9559, 11132] |
+| Endoscapes-val     | CholecT50-train    | 2             | [66, 103]                                      | [121, 127] |
 | Endoscapes-val     | CholecT50-val      | 0             | -                                              | - |
 | Endoscapes-val     | CholecT50-test     | 0             | -                                              | - |
 | Endoscapes-test    | CholecT50-train    | 0             | -                                              | - |
